@@ -9,7 +9,6 @@
     in
     {
       enable = true;
-      catppuccin.enable = true;
 
       viAlias = true;
       vimAlias = true;
