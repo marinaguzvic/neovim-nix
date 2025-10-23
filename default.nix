@@ -21,7 +21,6 @@
         luajitPackages.jsregexp
         python312Packages.pynvim
         xclip
-        wl-clipboard
         clojure-lsp
         # linsters
         clj-kondo
@@ -182,7 +181,7 @@
             owner = "itchyny";
             repo = "vim-qfedit";
             rev = "master";
-            sha256 = "sha256-4ifqqrx293+jPCnxA+nqOj7Whr2FkM+iuQ8ycxs55X0=";
+            sha256 = "sha256-dzxunlrCDelecXUI4kXRHjtwGpQUXVlcuCPuoZmQ39U";
           };
         })
         {
@@ -197,17 +196,7 @@
           };
           # config = toLuaFile ./nvim/plugins/kubernetes.lua;
         }
-        {
-          plugin = pkgs.vimUtils.buildVimPlugin {
-            name = "conjure-locstack";
-            src = pkgs.fetchFromGitHub {
-              owner = "walterl";
-              repo = "conjure-locstack";
-              rev = "f6b4ab7a2d307cdf4f561aa88f16f16cb7513961";
-              sha256 = "sha256-zq8raDCY6uKf97esbQGNvPAMqi2LzIVt5lRlb53/5PU=";
-            };
-          };
-        }
+        
 
       ];
 
